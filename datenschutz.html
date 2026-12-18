@@ -6,7 +6,7 @@ nav{font-size:14px;margin-bottom:24px;color:#52606d}nav a{color:#1a73e8;text-dec
 a{color:#1a73e8}footer{margin-top:48px;font-size:13px;color:#7b8794}.cta{display:inline-block;background:#1a73e8;color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none}</style>
 </head><body><nav><a href="index.html">Start</a> · <a href="support.html">Hilfe</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a> · <a href="impressum.html">Impressum</a></nav>
 <h1>Datenschutzerklärung für „FileFoundry Buchhaltung“ (Add-on für Google Sheets)</h1>
-<p>Stand: Dezember 2026</p>
+<p>Stand: 18. Dezember 2026</p>
 <h2>1. Verantwortlicher</h2>
 <p>Philipp Schweiger (FileFoundryShop), c/o Online-Impressum 13820, Europaring 90, 53757 Sankt Augustin, Deutschland. E-Mail: filefoundry.shop [at] gmail.com</p>
 <h2>2. Kurz gesagt</h2>
@@ -25,12 +25,27 @@ a{color:#1a73e8}footer{margin-top:48px;font-size:13px;color:#7b8794}.cta{display
 <li>„Verbindung mit externem Dienst herstellen“ (script.external_request), ausschließlich für die Lizenzprüfung bei Polar.</li>
 </ul>
 <p>Kein Zugriff auf Google Drive, Gmail oder andere Dateien.</p>
+<p><strong>Welche Google-Daten genau genutzt werden:</strong> Das Add-on liest und schreibt ausschließlich Inhalte der Google-Tabelle, in der du es geöffnet hast: die importierten Etsy-Zeilen (Blatt „Etsy Import“) und die daraus berechneten Auswertungsblätter (Übersicht Monat, Gebühren, Kleinunternehmer). Diese Daten verlassen deine Tabelle nicht.</p>
+<p><strong>Weitergabe an Dritte:</strong> Google-Nutzerdaten (also Tabelleninhalte) werden an niemanden weitergegeben, auch nicht an uns. Einzige Verbindung nach außen ist die Lizenzprüfung bei Polar; dabei werden nur der von dir eingegebene Lizenzschlüssel und unsere Organisations-ID übertragen, keine Tabelleninhalte und keine Daten aus deinem Google-Konto.</p>
 <p>Die Nutzung und Weitergabe von Informationen, die über Google APIs empfangen werden, entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung („Limited Use“). Daten aus Google-Konten werden nicht an Dritte weitergegeben, nicht für Werbung genutzt und nicht von Menschen gelesen.</p>
-<h2>5. Speicherdauer und Löschung</h2>
-<p>Alle Tabellendaten verwaltest du selbst in Google Sheets. Den gespeicherten Lizenzschlüssel entfernst du, indem du das Add-on deinstallierst oder in der Seitenleiste die Lizenz entfernst.</p>
-<h2>6. Deine Rechte</h2>
+<h2>5. Sicherheit</h2>
+<ul>
+<li>Die gesamte Verarbeitung läuft innerhalb von Google Apps Script in deinem Google-Konto. Wir betreiben keinen eigenen Server und speichern keine Kopie deiner Daten.</li>
+<li>Die Lizenzprüfung bei Polar erfolgt ausschließlich verschlüsselt über HTTPS (TLS).</li>
+<li>Der Lizenzschlüssel liegt in den nur für dein Konto lesbaren Benutzereinstellungen des Add-ons (UserProperties). Andere Nutzer derselben Tabelle und wir als Anbieter haben darauf keinen Zugriff.</li>
+</ul>
+<h2>6. Speicherdauer, Widerruf und Löschung</h2>
+<ul>
+<li>Tabellendaten bleiben so lange in deiner Tabelle, bis du sie löschst (z. B. über den Menüpunkt „Alle Importdaten löschen …“ oder durch Löschen der Blätter bzw. der Tabelle).</li>
+<li>Den Lizenzschlüssel entfernst du in der Seitenleiste („Lizenz entfernen“) oder durch Deinstallieren des Add-ons.</li>
+<li>Zugriff widerrufen: Unter <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a> kannst du „FileFoundry Buchhaltung“ jederzeit den Zugriff entziehen. Deinstallieren: in Google Sheets unter „Erweiterungen → Add-ons → Add-ons verwalten“.</li>
+<li>Bei uns gespeicherte Daten gibt es nicht; Daten zu Käufen der Pro-Version löscht Polar nach seinen Vorgaben. Fragen oder Löschanfragen kannst du an die oben genannte E-Mail-Adresse richten.</li>
+</ul>
+<h2>7. Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) sowie das Recht auf Beschwerde bei einer Aufsichtsbehörde, z. B. beim Bayerischen Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach.</p>
-<h2>7. Diese Webseite</h2>
-<p>Diese Seite wird mit Google Sites bereitgestellt. Beim Aufruf verarbeitet Google technisch notwendige Daten (z. B. IP-Adresse) gemäß der Datenschutzerklärung von Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<h2>8. Diese Webseite</h2>
+<p>Diese Seite wird über GitHub Pages (GitHub, Inc., USA) bereitgestellt. Beim Aufruf verarbeitet GitHub technisch notwendige Daten (z. B. IP-Adresse) gemäß seiner Datenschutzerklärung: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a> Wir selbst setzen keine Cookies und kein Tracking ein.</p>
+<h2>Summary in English</h2>
+<p>FileFoundry Buchhaltung is a Google Sheets editor add-on. It only reads and writes the spreadsheet it is opened in (scope spreadsheets.currentonly), shows a sidebar (script.container.ui) and makes one external request (script.external_request): validating a Pro licence key with our payment provider Polar over HTTPS/TLS. Only the licence key and our organisation ID are sent. Google user data (spreadsheet content) is never transferred to us or to any third party, never used for advertising, never sold and never read by humans. We run no server and store no copies. Our use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Data stays in your spreadsheet until you delete it. You can revoke access at any time at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a> and uninstall the add-on via Extensions → Add-ons → Manage add-ons. Contact: filefoundry.shop [at] gmail.com</p>
 <footer>© 2026 FileFoundryShop · Philipp Schweiger · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></footer>
 </body></html>
